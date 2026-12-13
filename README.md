@@ -17,6 +17,8 @@
 
 # Welcome to the Stride Game Engine
 
+This branch contains a [standalone Game Studio 4.4.3 preview](docs/build/4.4.3-preview.md) with Scene Sync, script reload fixes and editor UI improvements.
+
 Stride is an open-source C# game engine designed for realistic rendering and VR. Highly modular, it aims to give game makers more flexibility in their development. Stride comes with an editor, [Game Studio](https://doc.stride3d.net/latest/en/manual/game-studio/index.html), which allows you to create and manage the content of your games or applications visually and intuitively. To learn more about Stride, visit [stride3d.net](https://stride3d.net/).
 
 ![Stride Editor](https://stride3d.net/images/external/script-editor.png)
